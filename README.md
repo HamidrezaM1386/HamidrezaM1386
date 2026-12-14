@@ -1,5 +1,5 @@
 <div align="center">
-<img src="[https://capsule-render.vercel.app/api](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hamidreza&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=FrontEnd developer | Building Scalable Web Applications&descAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hamidreza&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=FrontEnd developer | Building Scalable Web Applications&descAlignY=55" width="100%"/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Hamidreza+👋;FrontEnd;FrontEnd developer | Building Scalable Web Applications" alt="Typing SVG"/>
 </div>
 
