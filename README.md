@@ -1,54 +1,24 @@
-# Hi, I'm Hamidreza 👋
+<h1 align="center">Hi, I'm Hamidreza</h1>
+<h3 align="center">Hello, welcome to my GitHub. I am a front-end developer and I work with HTML, CSS, JS, and React. I will be proficient in Next.js soon.</h3>
 
-I am a front-end developer and I work with HTML, CSS, JS, and React. I will be proficient in Next.js soon. | Building Scalable Web Applications
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=hamidrezam1386&label=Profile%20views&color=0e75b6&style=flat" alt="hamidrezam1386" /> </p>
 
-Hello, welcome to my GitHub. I am a front-end developer and I work with HTML, CSS, JS, and React. I will be proficient in Next.js soon.
+- I am learning to **Nextjs**
 
----
+- You can see my first big project html css js [Modise](https://github.com/HamidrezaM1386/Modise)
 
-## 🚀 Tech Stack
+- How to reach me ? **hamidrezamasomi86@gmail.com**
 
-### Languages & Core
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/www.linkedin.com/in/hamidreza-masomi-422b49423" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/hamidreza-masomi-422b49423" height="30" width="40" /></a>
 </p>
 
-### Frontend & UI
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="vite" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwindcss" width="40" height="40"/>
-</p>
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
 
-### DevOps & Tools
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/>
-</p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hamidrezam1386&show_icons=true&locale=en&layout=compact" alt="hamidrezam1386" /></p>
 
-### Editors & IDEs
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
-</p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hamidrezam1386&show_icons=true&locale=en" alt="hamidrezam1386" /></p>
 
----
-
-## 🎯 Focus Areas
-- Modern Frontend: Developing performant, SEO-friendly web apps using Next.js and React with TypeScript & Tailwind CSS.
-- Clean Code & UX: Writing maintainable code, adhering to best practices, and optimizing user experience.
-
----
-
-## 💻 Projects & Frontend Work
-Here are some of my front-end projects and interactive applications:
-
-- **Frontend Web Applications:** Developed responsive and dynamic user interfaces using React, Vite, HTML, CSS, and Tailwind CSS.
-- **🎮 Mario Game Project:** Check out my interactive Mario game implementation on my GitHub profile!
-
----
-
-## 📫 Connect with Me
-- **GitHub:** [HamidrezaM1386](https://github.com/HamidrezaM1386)
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hamidrezam1386&" alt="hamidrezam1386" /></p>
